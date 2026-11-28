@@ -1,6 +1,6 @@
-<a href="https://github.com/blehgk">
-  <img src="assets/hero-icif.png" width="100%" alt="MizerZ, ICIF. Computer vision, full-stack web and bots.">
-</a>
+# MizerZ · ICIF
+
+Computer vision · Full-stack web · Bots
 
 <br>
 
