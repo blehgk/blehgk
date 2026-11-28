@@ -1,4 +1,4 @@
-<a href="https://github.com/ZzZtunombreZzZ">
+<a href="https://github.com/blehgk">
   <img src="assets/hero-icif.svg" width="100%" alt="MizerZ, ICIF. Computer vision, full-stack web and bots.">
 </a>
 
